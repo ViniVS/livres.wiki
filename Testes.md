@@ -57,5 +57,7 @@ Testes funcionais
 
 Diagrama demonstrando o fluxo do teste que tenta inserir um novo consumidor ao sistema utilizando a interface gráfica. imagem do diagrama do teste inserindo um novo consumidor
 ![](https://github.com/EdreiFernandes/livres/blob/devL1/docs/inserirNovo.jpeg)
+
 Diagrama demonstrando o fluxo do teste que tenta inserir um consumidor já existente no sistema utilizando a interface gráfica. imagem do diagrama do teste inserindo um consumidor existente
+
 ![](https://github.com/EdreiFernandes/livres/blob/devL1/docs/inserirExistente.jpeg)
